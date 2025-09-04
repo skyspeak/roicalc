@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prospecting ROI Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Prospecting ROI Calculator</h1>
+            <p class="subtitle">Calculate the potential revenue impact of improved prospecting with our advanced ROI calculator</p>
+        </header>
+
+        <div class="calculator-container">
+            <div class="input-section">
+                <h2>Input Parameters</h2>
+                
+                <div class="input-group">
+                    <label for="opportunity-win-rate">Opportunity Win Rate (%)</label>
+                    <input type="number" id="opportunity-win-rate" min="0" max="100" value="25" step="0.1">
+                    <div class="slider-container">
+                        <input type="range" id="win-rate-slider" min="0" max="100" value="25" step="0.1">
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="input-group">
+                    <label for="cost-missed-leads">Cost of Missed Leads ($)</label>
+                    <input type="number" id="cost-missed-leads" min="0" value="1000" step="100">
+                    <div class="slider-container">
+                        <input type="range" id="missed-leads-slider" min="0" max="10000" value="1000" step="100">
+                    </div>
+                    <small>Estimated cost per lead that you're currently missing</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="cost-mistimed-outreach">Cost of Mistimed Outreach ($)</label>
+                    <input type="number" id="cost-mistimed-outreach" min="0" value="500" step="50">
+                    <div class="slider-container">
+                        <input type="range" id="mistimed-outreach-slider" min="0" max="5000" value="500" step="50">
+                    </div>
+                    <small>Cost of reaching out to prospects at the wrong time</small>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <h2>Results</h2>
+
+
+                <div class="cost-analysis">
+                    <h3>Cost Analysis</h3>
+                    <div class="metric-card">
+                        <div class="metric-value" id="missed-leads-cost">$0</div>
+                        <div class="metric-label">Cost of Missed Leads</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value" id="mistimed-outreach-cost">$0</div>
+                        <div class="metric-label">Cost of Mistimed Outreach</div>
+                    </div>
+                    <div class="metric-card total-cost">
+                        <div class="metric-value" id="total-cost">$0</div>
+                        <div class="metric-label">Total Cost Impact</div>
+                    </div>
+                </div>
+
+                <button class="recalculate-btn" onclick="calculateROI()">Recalculate</button>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h3>Ready to unlock these opportunities?</h3>
+            <p>Get access to our comprehensive prospecting database and start closing more deals today.</p>
+            <button class="cta-btn">Talk to Sales</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
